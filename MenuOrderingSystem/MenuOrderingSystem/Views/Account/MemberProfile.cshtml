@@ -1,0 +1,17 @@
+﻿@model MenuOrderingSystem.Models.Member
+@{
+    ViewBag.Title = "Member | Profile";
+}
+
+<h2>👤 Member Profile</h2>
+
+<div class="card p-3" style="max-width:500px;">
+    <img src="/photos/@Model.PhotoURL" class="img-thumbnail mb-3" style="max-height:200px;" />
+
+    <p><strong>Email:</strong> @Model.Email</p>
+    <p><strong>Name:</strong> @Model.Name</p>
+    <p><strong>Phone:</strong> @Model.Phone</p>
+
+    <a href="/Account/UpdateProfile" class="btn btn-primary">✏️ Edit Profile</a>
+    <a href="/Account/UpdatePassword" class="btn btn-warning">🔑 Change Password</a>
+</div>
